@@ -1,0 +1,34 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 804.02 872.43"
+     stroke="currentColor" stroke-width="12">
+    <title>washing-machine</title>
+    <path d="M117,213.41l1.65,654.81,788.69-2-1.64-654.81Z" transform="translate(-109.41 -72)" fill="none"
+          stroke-linecap="round" stroke-miterlimit="10"/>
+    <path d="M850.32,78,171.7,79.7a29.43,29.43,0,0,0-28.56,22.68L117,213.41l788.7-2L879,100.53A29.41,29.41,0,0,0,850.32,78Z"
+          transform="translate(-109.41 -72)" fill="none" stroke-linecap="round" stroke-miterlimit="10"
+    />
+    <path d="M907.33,866.24l.11,40.87a29.42,29.42,0,0,1-29.35,29.49l-729.86,1.83a29.42,29.42,0,0,1-29.49-29.34l-.1-40.87Z"
+          transform="translate(-109.41 -72)" fill="none" stroke-linecap="round" stroke-miterlimit="10"
+    />
+    <path d="M511,78.85s.25,101.34.33,132.51" transform="translate(-109.41 -72)" fill="none"
+          stroke-linecap="round" stroke-miterlimit="10"/>
+    <path d="M732.68,539.31c.31,121.73-98.16,220.7-220,221S292,662.15,291.65,540.41s98.16-220.76,220-221.07S732.38,417.5,732.68,539.31Z"
+          transform="translate(-109.41 -72)" fill="none" stroke-linecap="round" stroke-miterlimit="10"
+    />
+    <path d="M672.38,539.46a163.57,163.57,0,0,1-.84,16.92,107.08,107.08,0,0,0-188.28,22.86A77,77,0,0,0,375.37,623.4a160.25,160.25,0,1,1,297-83.94Z"
+          transform="translate(-109.41 -72)" fill="none" stroke-linecap="round" stroke-miterlimit="10"
+    />
+    <path d="M671.54,556.38a160.06,160.06,0,0,1-156,143.56c-1,.07-2,.07-2.92.07-2.61,0-5.28,0-7.89-.17A160.25,160.25,0,0,1,375.37,623.4a77,77,0,0,1,107.89-44.16,107.08,107.08,0,0,1,188.28-22.86Z"
+          transform="translate(-109.41 -72)" fill="none" stroke-linecap="round" stroke-miterlimit="10"
+    />
+    <rect x="195.54" y="122.82" width="124.82" height="46.91" rx="11.73" fill="none"
+          stroke-linecap="round" stroke-miterlimit="10" transform="translate(-109.78 -71.35) rotate(-0.14)"/>
+    <path d="M841.61,144.81a33.42,33.42,0,1,1-33.5-33.33A33.43,33.43,0,0,1,841.61,144.81Z"
+          transform="translate(-109.41 -72)" fill="none" stroke-linecap="round" stroke-miterlimit="10"
+    />
+    <line x1="260.51" y1="73.99" x2="343.19" y2="73.78" fill="none" stroke-linecap="round"
+          stroke-miterlimit="10"/>
+    <line x1="437.81" y1="73.55" x2="520.49" y2="73.34" fill="none" stroke-linecap="round"
+          stroke-miterlimit="10"/>
+    <line x1="550.7" y1="73.26" x2="633.39" y2="73.05" fill="none" stroke-linecap="round"
+          stroke-miterlimit="10"/>
+</svg>

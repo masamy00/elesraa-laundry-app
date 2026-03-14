@@ -1,0 +1,17 @@
+version: "1.0"
+linter: jetbrains/qodana-js:2025.1
+profile:
+  name: qodana.recommended
+include:
+  - name: CheckDependencyLicenses
+exclude:
+  - name: "Node Modules"
+    file: "**/node_modules/**"
+  - name: "Metro Config"
+    file: "**/metro.config.js"
+  - name: "Babel Config"
+    file: "**/babel.config.js"
+  - name: "ESLint Config"
+    file: "**/.eslintrc.js"
+  - name: "TypeScript Config"
+    file: "**/tsconfig.json"

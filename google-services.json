@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "402357715706",
+    "project_id": "el-esraa-laundry",
+    "storage_bucket": "el-esraa-laundry.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:402357715706:android:3978bd2a4a58aac66b3f43",
+        "android_client_info": {
+          "package_name": "com.picode.elesraalaundry"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9kBKxAn9LwCs__rvHqkCWvJef6_mFcNs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

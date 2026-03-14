@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1008.16 893.01" stroke="currentColor" stroke-width="12">
+    <title>washing-dish</title>
+    <g style="isolation:isolate">
+        <g id="Layer_1" data-name="Layer 1">
+            <path d="M68.9,395.64l78.88-.09.13,112.32L69,508a11.69,11.69,0,0,1-2.28-.14,55.91,55.91,0,0,1-53.9-55.92v-.07A56.11,56.11,0,0,1,68.9,395.64Z"
+                  transform="translate(-6.84 -63.42)" fill="none" stroke-linecap="round"
+                  stroke-miterlimit="10"/>
+            <path d="M952.94,507l-531.26.61.3,263.9a17.85,17.85,0,0,1-17.81,17.85l-238.12.27a17.79,17.79,0,0,1-17.84-17.81l-.3-263.9L69,508a11.69,11.69,0,0,1-2.28-.14l69.92,409.73a39.6,39.6,0,0,0,39,32.88l677.17-.78a39.58,39.58,0,0,0,38.92-33l69.06-410.33A55.69,55.69,0,0,1,952.94,507Z"
+                  transform="translate(-6.84 -63.42)" fill="none" stroke-linecap="round"
+                  stroke-miterlimit="10"/>
+            <path d="M1009,450.69v.08A56.31,56.31,0,0,1,952.94,507l-531.26.61-.13-112.32,531.26-.61A56.11,56.11,0,0,1,1009,450.69Z"
+                  transform="translate(-6.84 -63.42)" fill="none" stroke-linecap="round"
+                  stroke-miterlimit="10"/>
+            <path d="M421.54,383.6,422,771.46a17.85,17.85,0,0,1-17.81,17.85l-238.12.27a17.79,17.79,0,0,1-17.84-17.81l-.44-387.86a17.78,17.78,0,0,1,17.8-17.84l238.12-.27a6.3,6.3,0,0,1,1.18.07A17.81,17.81,0,0,1,421.54,383.6Z"
+                  transform="translate(-6.84 -63.42)" fill="none" stroke-linecap="round"
+                  stroke-miterlimit="10"/>
+            <rect x="195.86" y="366.01" width="41.76" height="423.51" fill="none"
+                  stroke-linecap="round" stroke-miterlimit="10" transform="translate(-7.49 -63.17) rotate(-0.07)"/>
+            <path d="M944.48,383.3a83,83,0,0,1-.8,11.34l-522.13.6V383.6a17.81,17.81,0,0,0-16.67-17.73A53.88,53.88,0,0,1,477,337.43,62,62,0,0,1,587.1,309.32a74.13,74.13,0,0,1,111.45-50.95,87.57,87.57,0,0,1,168.27,33.84,74.73,74.73,0,0,1-.51,9.13A82.19,82.19,0,0,1,944.48,383.3Z"
+                  transform="translate(-6.84 -63.42)" fill="none" stroke-linecap="round"
+                  stroke-miterlimit="10"/>
+            <path d="M531.76,163.1A33.14,33.14,0,1,1,498.58,130,33.14,33.14,0,0,1,531.76,163.1Z"
+                  transform="translate(-6.84 -63.42)" fill="none" stroke-linecap="round"
+                  stroke-miterlimit="10" style="mix-blend-mode:soft-light"/>
+            <circle cx="331.17" cy="264.2" r="22.71" transform="translate(-61.76 26.42) rotate(-14.28)" fill="none"
+                    stroke-linecap="round" stroke-miterlimit="10"
+                    style="mix-blend-mode:soft-light"/>
+            <path d="M378.82,86.26a16.87,16.87,0,1,1-16.89-16.84A16.87,16.87,0,0,1,378.82,86.26Z"
+                  transform="translate(-6.84 -63.42)" fill="none" stroke-linecap="round"
+                  stroke-miterlimit="10" style="mix-blend-mode:soft-light"/>
+        </g>
+    </g>
+</svg>
